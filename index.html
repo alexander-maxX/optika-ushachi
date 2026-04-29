@@ -1,0 +1,573 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Оптика в Ушачах. Подбор очков по рецепту, контактные линзы. Более 300 моделей оправ. Ул. Советская, 74. Тел: +375 (33) 388-64-69">
+    <meta name="keywords" content="оптика, очки, контактные линзы, подбор очков, Ушачи, Витебская область">
+    <meta property="og:title" content="Оптика в Ушачах — Очки, линзы, подбор по рецепту">
+    <meta property="og:description" content="Профессиональная оптика в Ушачах. Подбор очков по рецепту, большой выбор оправ и линз.">
+    <meta property="og:type" content="website">
+    <title>Оптика в Ушачах — Очки, линзы, подбор по рецепту</title>
+    
+    <!-- Фавиконка -->
+    <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext y='.9em' font-size='90'%3E👁%3C/text%3E%3C/svg%3E">
+    <link rel="alternate icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ccircle cx='50' cy='50' r='45' fill='%232c5f7f'/%3E%3Ctext x='50' y='68' font-size='60' text-anchor='middle' fill='white'%3E👁%3C/text%3E%3C/svg%3E">
+    
+    <!-- Подключение стилей -->
+    <link rel="stylesheet" href="css/style.css">
+    <!-- Оптимизация загрузки шрифтов и изображений -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="preconnect" href="https://images.unsplash.com">
+    <link rel="preconnect" href="https://images.pexels.com">
+</head>
+<body>
+    <!-- Ссылка для быстрого перехода к контенту (доступность) -->
+    <a href="#main-content" class="skip-link">Перейти к основному содержанию</a>
+
+    <!-- 1. ВЕРХНЯЯ ИНФОРМАЦИОННАЯ ПАНЕЛЬ -->
+    <div class="top-bar" role="banner">
+        <div class="container">
+            <div class="top-bar-left">
+                <span aria-label="Адрес">📍 г.п. Ушачи, ул. Советская, 74</span>
+                <span aria-label="Режим работы">🕐 Пн-Пт: 8:00 - 15:00, Сб-Вс: выходные</span>
+            </div>
+            <a href="tel:+375333886469" aria-label="Позвонить: +375 триста тридцать три, 388-64-69">
+                📞 +375 (33) 388-64-69
+            </a>
+        </div>
+    </div>
+
+    <!-- 2. ШАПКА САЙТА И НАВИГАЦИЯ -->
+    <header role="banner">
+        <div class="container">
+            <a href="#" class="logo" onclick="window.scrollTo({top: 0, behavior: 'smooth'}); return false;" aria-label="Оптика Ушачи - на главную">
+                <div class="logo-icon" aria-hidden="true">👁</div>
+                <div class="logo-text">
+                    <h1>ОПТИКА</h1>
+                    <span>Магазин в Ушачах</span>
+                </div>
+            </a>
+            <nav role="navigation" aria-label="Основная навигация">
+                <ul id="nav-menu">
+                    <li><a href="#home">Главная</a></li>
+                    <li><a href="#advantages">Преимущества</a></li>
+                    <li><a href="#categories">Каталог</a></li>
+                    <li><a href="#products">Товары</a></li>
+                    <li><a href="#contacts">Контакты</a></li>
+                </ul>
+            </nav>
+            <button class="burger" onclick="toggleMenu()" aria-label="Открыть меню" aria-expanded="false" aria-controls="nav-menu">
+                <span></span><span></span><span></span>
+            </button>
+        </div>
+    </header>
+    
+        
+    <!-- === ЭКРАН ЗАТЕМНЕНИЯ (ОВЕРЛЕЙ) === -->
+    <div id="overlay"></div>
+
+   
+    <main id="main-content">
+        <!-- 3. ГЛАВНЫЙ ЭКРАН (HERO) -->
+        <section class="hero" id="home" aria-labelledby="hero-heading">
+            <div class="container">
+                <div>
+                    <h2 id="hero-heading">Забота о вашем зрении — наша профессия</h2>
+                    <p>Более 300 моделей оправ, 200 моделей солнцезащитных очков, контактные линзы и профессиональный подбор по рецепту в Ушачах</p>
+                    <div class="hero-buttons">
+                        <a href="#" onclick="openModal(); return false;" class="btn">Записаться на приём</a>
+                        <a href="#categories" class="btn btn-outline">Смотреть каталог</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 4. ПРЕИМУЩЕСТВА -->
+        <section class="advantages" id="advantages" aria-labelledby="advantages-heading">
+            <div class="container">
+                <div class="section-title fade-in">
+                    <h2 id="advantages-heading">Наши преимущества</h2>
+                    <p>Почему выбирают нашу оптику в Ушачах</p>
+                </div>
+                <div class="advantages-grid">
+                    <!-- 1. Подбор по рецепту -->
+                    <article class="advantage-card fade-in">
+                        <span class="advantage-icon" aria-hidden="true">📝</span>
+                        <h3>Подбор по рецепту</h3>
+                        <p>Профессионально изготовим очки точно по вашему медицинскому рецепту.</p>
+                    </article>
+
+                    <!-- 2. Ассортимент -->
+                    <article class="advantage-card fade-in">
+                        <span class="advantage-icon" aria-hidden="true">🛍️</span>
+                        <h3>Большой ассортимент</h3>
+                        <p>Более 300 моделей оправ на любой вкус и кошелек.</p>
+                    </article>
+
+                    <!-- 3. Бренды -->
+                    <article class="advantage-card fade-in">
+                        <span class="advantage-icon" aria-hidden="true">🏆</span>
+                        <h3>Брендовая оптика</h3>
+                        <p>В наличии модели от известных мировых производителей.</p>
+                    </article>
+
+                    <!-- 4. Цены -->
+                    <article class="advantage-card fade-in">
+                        <span class="advantage-icon" aria-hidden="true">💰</span>
+                        <h3>Доступные цены</h3>
+                        <p>Честные цены без лишних наценок. Работаем для людей.</p>
+                    </article>
+
+                    <!-- 5. Ремонт -->
+                    <article class="advantage-card fade-in">
+                        <span class="advantage-icon" aria-hidden="true">🔧</span>
+                        <h3>Ремонт и настройка</h3>
+                        <p>Быстрый ремонт любой сложности: замена винтов, носоупоров, выправка.</p>
+                    </article>
+
+                    <!-- 6. Подход -->
+                    <article class="advantage-card fade-in">
+                        <span class="advantage-icon" aria-hidden="true">🤝</span>
+                        <h3>Индивидуальный подход</h3>
+                        <p>Поможем выбрать оправу, которая идеально подойдет именно вам.</p>
+                    </article>
+
+                    <!-- 7. Гарантия -->
+                    <article class="advantage-card fade-in">
+                        <span class="advantage-icon" aria-hidden="true">🛡️</span>
+                        <h3>Гарантия качества</h3>
+                        <p>Предоставляем гарантию на все оправы и линзы при покупке у нас.</p>
+                    </article>
+
+                    <!-- 8. Скорость -->
+                    <article class="advantage-card fade-in">
+                        <span class="advantage-icon" aria-hidden="true">⚡</span>
+                        <h3>Быстрое изготовление</h3>
+                        <p>Изготовление очков в короткие сроки. Ценим ваше время.</p>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- 5. КАТЕГОРИИ ТОВАРОВ -->
+        <section class="categories" id="categories" aria-labelledby="categories-heading">
+            <div class="container">
+                <div class="section-title fade-in">
+                    <h2 id="categories-heading">Мы предлагаем вам</h2>
+                    <p>Всё для вашего зрения в одном месте</p>
+                </div>
+                <div class="categories-grid">
+                    <!-- 1. Оправы -->
+                    <article class="category-card fade-in">
+                        <div class="category-image">
+                            <img src="images/cat-frames.jpg" alt="Разнообразные оправы для очков" width="600" height="400" loading="lazy">
+                            <span class="image-note">* Фото для примера</span>
+                        </div>
+                        <div class="category-info">
+                            <h3>Оправы</h3>
+                            <p>Более 300 моделей на любой вкус</p>
+                        </div>
+                    </article>
+
+                    <!-- 2. Солнечные очки -->
+                    <article class="category-card fade-in">
+                        <div class="category-image">
+                            <img src="images/cat-sunglasses.jpg" alt="Стильные солнцезащитные очки" width="600" height="400" loading="lazy">
+                            <span class="image-note">* Фото для примера</span>
+                        </div>
+                        <div class="category-info">
+                            <h3>Солнечные очки</h3>
+                            <p>Защита и стиль в каждой паре</p>
+                        </div>
+                    </article>
+
+                    <!-- 3. Брендовая оптика -->
+                    <article class="category-card fade-in">
+                        <div class="category-image">
+                            <img src="images/cat-branded.jpg" alt="Брендовая оптика от известных производителей" width="600" height="400" loading="lazy">
+                            <span class="image-note">* Фото для примера</span>
+                        </div>
+                        <div class="category-info">
+                            <h3>Брендовая оптика</h3>
+                            <p>Prada, Vogue, Versace и другие</p>
+                        </div>
+                    </article>
+
+                    <!-- 4. Линзы и растворы -->
+                    <article class="category-card fade-in">
+                        <div class="category-image">
+                            <img src="images/cat-lenses.jpg" alt="Контактные линзы и растворы для ухода" width="600" height="400" loading="lazy">
+                            <span class="image-note">* Фото для примера</span>
+                        </div>
+                        <div class="category-info">
+                            <h3>Линзы и растворы</h3>
+                            <p>Всё для комфортного ношения</p>
+                        </div>
+                    </article>
+
+                    <!-- 5. Детские очки -->
+                    <article class="category-card fade-in">
+                        <div class="category-image">
+                            <img src="images/kids-glasses.jpg" alt="Детские очки с прочной оправой" width="600" height="400" loading="lazy">
+                            <span class="image-note">* Фото для примера</span>
+                        </div>
+                        <div class="category-info">
+                            <h3>Детские очки</h3>
+                            <p>Прочные оправы с гибкими дужками</p>
+                        </div>
+                    </article>
+
+                    <!-- 6. Спортивные очки -->
+                    <article class="category-card fade-in">
+                        <div class="category-image">
+                            <img src="images/sport-glasses.jpg" alt="Спортивные очки для активного отдыха" width="600" height="400" loading="lazy">
+                            <span class="image-note">* Фото для примера</span>
+                        </div>
+                        <div class="category-info">
+                            <h3>Спортивные очки</h3>
+                            <p>Для бега, велоспорта и активного отдыха</p>
+                        </div>
+                    </article>
+
+                    <!-- 7. Прогрессивные очки -->
+                    <article class="category-card fade-in">
+                        <div class="category-image">
+                            <img src="images/progressive-glasses.jpg" alt="Прогрессивные очки для чтения и дали" width="600" height="400" loading="lazy">
+                            <span class="image-note">* Фото для примера</span>
+                        </div>
+                        <div class="category-info">
+                            <h3>Прогрессивные очки</h3>
+                            <p>Четкое зрение на всех расстояниях</p>
+                        </div>
+                    </article>
+
+                    <!-- 8. Аксессуары -->
+                    <article class="category-card fade-in">
+                        <div class="category-image">
+                            <img src="images/accessories.jpg" alt="Аксессуары для очков: футляры, цепочки, салфетки" width="600" height="400" loading="lazy">
+                            <span class="image-note">* Фото для примера</span>
+                        </div>
+                        <div class="category-info">
+                            <h3>Аксессуары</h3>
+                            <p>Футляры, цепочки, салфетки и спреи</p>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- 6. ПОЛЕЗНЫЕ СТАТЬИ -->
+        <section class="info-blocks" id="articles" aria-labelledby="info-heading">
+            <div class="container">
+                <div class="section-title fade-in">
+                    <h2 id="info-heading">Важная информация</h2>
+                    <p>Полезные статьи о зрении и оптике</p>
+                </div>
+                <div class="info-grid">
+                    
+                    <!-- Статья 1: Прогрессивные очки -->
+                    <article class="info-card fade-in">
+                        <div style="font-size: 3rem; margin-bottom: 15px;">
+                            <svg viewBox="0 0 100 100" width="80" height="80" fill="none" stroke="white" stroke-width="2">
+                                <rect x="10" y="30" width="35" height="25" rx="5"/>
+                                <rect x="55" y="30" width="35" height="25" rx="5"/>
+                                <line x1="45" y1="42" x2="55" y2="42"/>
+                                <line x1="10" y1="42" x2="5" y2="35"/>
+                                <line x1="90" y1="42" x2="95" y2="35"/>
+                                <path d="M 20 65 Q 50 80 80 65" stroke-width="3" fill="none"/>
+                            </svg>
+                        </div>
+                        <h3>Прогрессивные очки</h3>
+                        <p>С возрастом большинство людей замечает необходимость изменить диоптрии или приобрести дополнительную пару очков для чтения.</p>
+                        <a href="#" onclick="openArticle('progressive'); return false;" aria-label="Читать статью о прогрессивных очках">Подробнее</a>
+                    </article>
+
+                    <!-- Статья 2: Как подобрать линзы -->
+                    <article class="info-card fade-in">
+                        <div style="font-size: 3rem; margin-bottom: 15px;">
+                            <svg viewBox="0 0 100 100" width="80" height="80" fill="none" stroke="white" stroke-width="2">
+                                <circle cx="50" cy="50" r="35"/>
+                                <circle cx="50" cy="50" r="25" opacity="0.6"/>
+                                <circle cx="50" cy="50" r="15" opacity="0.8"/>
+                                <path d="M 50 15 L 50 5 M 50 95 L 50 85 M 15 50 L 5 50 M 95 50 L 85 50"/>
+                            </svg>
+                        </div>
+                        <h3>Как подобрать линзы</h3>
+                        <p>Профессиональные рекомендации по выбору контактных линз. Типы линз, материалы, режимы замены.</p>
+                        <a href="#" onclick="openArticle('lenses'); return false;" aria-label="Читать статью о подборе линз">Подробнее</a>
+                    </article>
+
+                    <!-- Статья 3: Подбор очков -->
+                    <article class="info-card fade-in">
+                        <div style="font-size: 3rem; margin-bottom: 15px;">
+                            <svg viewBox="0 0 100 100" width="80" height="80" fill="none" stroke="white" stroke-width="2">
+                                <path d="M 20 50 Q 35 30 50 50 Q 65 70 80 50"/>
+                                <circle cx="50" cy="50" r="8" fill="white"/>
+                                <path d="M 30 20 L 30 10 M 70 20 L 70 10 M 30 90 L 30 80 M 70 90 L 70 80"/>
+                                <path d="M 10 30 L 5 25 M 90 30 L 95 25 M 10 70 L 5 75 M 90 70 L 95 75"/>
+                            </svg>
+                        </div>
+                        <h3>Как подобрать очки</h3>
+                        <p>Советы по выбору оправы под форму лица. Как выбрать удобные и стильные очки.</p>
+                        <a href="#" onclick="openArticle('checkup'); return false;" aria-label="Читать статью о подборе очков">Подробнее</a>
+                    </article>
+
+                    <!-- Статья 4: Уход за очками -->
+                    <article class="info-card fade-in">
+                        <div style="font-size: 3rem; margin-bottom: 15px;">
+                            <svg viewBox="0 0 100 100" width="80" height="80" fill="none" stroke="white" stroke-width="2">
+                                <rect x="20" y="35" width="60" height="35" rx="5"/>
+                                <circle cx="65" cy="52" r="8"/>
+                                <path d="M 70 45 L 75 35 M 75 60 L 80 70"/>
+                                <rect x="30" y="45" width="20" height="15" rx="2" opacity="0.6"/>
+                            </svg>
+                        </div>
+                        <h3>Как ухаживать за очками</h3>
+                        <p>Правильный уход продлевает срок службы очков. Чем чистить, как хранить и чего избегать.</p>
+                        <a href="#" onclick="openArticle('care'); return false;" aria-label="Читать статью об уходе за очками">Подробнее</a>
+                    </article>
+
+                    <!-- Статья 5: Астигматизм -->
+                    <article class="info-card fade-in">
+                        <div style="font-size: 3rem; margin-bottom: 15px;">
+                            <svg viewBox="0 0 100 100" width="80" height="80" fill="none" stroke="white" stroke-width="2">
+                                <ellipse cx="50" cy="50" rx="35" ry="25"/>
+                                <ellipse cx="50" cy="50" rx="25" ry="15" opacity="0.6"/>
+                                <line x1="50" y1="20" x2="50" y2="80" stroke-dasharray="3,3"/>
+                                <line x1="20" y1="50" x2="80" y2="50" stroke-dasharray="3,3"/>
+                            </svg>
+                        </div>
+                        <h3>Что такое астигматизм</h3>
+                        <p>Распространенное нарушение зрения. Причины, симптомы и способы коррекции астигматизма.</p>
+                        <a href="#" onclick="openArticle('astigmatism'); return false;" aria-label="Читать статью об астигматизме">Подробнее</a>
+                    </article>
+
+                    <!-- Статья 6: Витамины для глаз -->
+                    <article class="info-card fade-in">
+                        <div style="font-size: 3rem; margin-bottom: 15px;">
+                            <svg viewBox="0 0 100 100" width="80" height="80" fill="none" stroke="white" stroke-width="2">
+                                <circle cx="35" cy="50" r="15"/>
+                                <circle cx="65" cy="50" r="15"/>
+                                <path d="M 35 35 Q 50 20 65 35"/>
+                                <path d="M 25 55 L 20 70 M 45 55 L 50 70 M 55 55 L 50 70 M 75 55 L 80 70"/>
+                                <circle cx="35" cy="50" r="8" fill="white" opacity="0.3"/>
+                                <circle cx="65" cy="50" r="8" fill="white" opacity="0.3"/>
+                            </svg>
+                        </div>
+                        <h3>Витамины для глаз</h3>
+                        <p>Какие витамины и микроэлементы необходимы для здоровья глаз. Продукты и добавки.</p>
+                        <a href="#" onclick="openArticle('vitamins'); return false;" aria-label="Читать статью о витаминах для глаз">Подробнее</a>
+                    </article>
+
+                </div>
+            </div>
+        </section>
+
+        <!-- 7. ПОПУЛЯРНЫЕ ТОВАРЫ -->
+        <section class="products" id="products" aria-labelledby="products-heading">
+            <div class="container">
+                <div class="section-title fade-in">
+                    <h2 id="products-heading">Популярные товары</h2>
+                    <p>Всегда в наличии в нашем магазине</p>
+                </div>
+                <div class="products-grid">
+                    
+                    <!-- Товар 1: Оправы -->
+                    <article class="product-card fade-in">
+                        <div class="product-image">
+                            <img src="images/prod-frames.jpg" alt="Стильные оправы для повседневного ношения" width="400" height="300" loading="lazy">
+                        </div>
+                        <div class="product-info">
+                            <h3>Стильные оправы</h3>
+                            <p>Легкие металлические и пластиковые модели для ежедневного комфорта.</p>
+                        </div>
+                    </article>
+
+                    <!-- Товар 2: Солнцезащитные -->
+                    <article class="product-card fade-in">
+                        <div class="product-image">
+                            <img src="images/prod-sun.jpg" alt="Поляризационные очки для защиты глаз" width="400" height="300" loading="lazy">
+                        </div>
+                        <div class="product-info">
+                            <h3>Защита от солнца</h3>
+                            <p>Поляризационные линзы для четкого зрения и защиты от бликов.</p>
+                        </div>
+                    </article>
+
+                    <!-- Товар 3: Растворы -->
+                    <article class="product-card fade-in">
+                        <div class="product-image">
+                            <img src="images/prod-solution.jpg" alt="Раствор и средства для ухода за линзами" width="400" height="300" loading="lazy">
+                        </div>
+                        <div class="product-info">
+                            <h3>Уход за линзами</h3>
+                            <p>Многофункциональные растворы для бережного очищения и увлажнения.</p>
+                        </div>
+                    </article>
+
+                    <!-- Товар 4: Компьютерные -->
+                    <article class="product-card fade-in">
+                        <div class="product-image">
+                            <img src="images/prod-pc.jpg" alt="Очки с защитой от синего света для работы" width="400" height="300" loading="lazy">
+                        </div>
+                        <div class="product-info">
+                            <h3>Для работы за ПК</h3>
+                            <p>Блокируют вредный синий свет экранов, снижая усталость глаз.</p>
+                        </div>
+                    </article>
+
+                    <!-- Товар 5: Детские -->
+                    <article class="product-card fade-in">
+                        <div class="product-image">
+                            <img src="images/prod-kids.jpg" alt="Прочные детские очки с гибкими дужками" width="400" height="300" loading="lazy">
+                        </div>
+                        <div class="product-info">
+                            <h3>Детские модели</h3>
+                            <p>Безопасные и гибкие оправы, которые выдержат активные игры.</p>
+                        </div>
+                    </article>
+
+                    <!-- Товар 6: Аксессуары -->
+                    <article class="product-card fade-in">
+                        <div class="product-image">
+                            <img src="images/prod-acc.jpg" alt="Набор аксессуаров: футляр, спрей и салфетка" width="400" height="300" loading="lazy">
+                        </div>
+                        <div class="product-info">
+                            <h3>Набор для ухода</h3>
+                            <p>Комплект из футляра, спрея-очистителя и салфетки из микрофибры.</p>
+                        </div>
+                    </article>
+
+                    <!-- Товар 7: Оптические линзы -->
+                    <article class="product-card fade-in">
+                        <div class="product-image">
+                            <img src="images/prod-lens.jpg" alt="Тонкие оптические линзы с покрытием" width="400" height="300" loading="lazy">
+                        </div>
+                        <div class="product-info">
+                            <h3>Тонкие линзы</h3>
+                            <p>Эстетичные линзы с упрочняющим и антибликовым покрытием.</p>
+                        </div>
+                    </article>
+
+                </div>
+            </div>
+        </section>
+
+        <!-- 8. КОНТАКТЫ -->
+        <section class="contacts" id="contacts" aria-labelledby="contacts-heading">
+            <div class="container">
+                <div class="section-title fade-in">
+                    <h2 id="contacts-heading">Контакты</h2>
+                    <p>Ждём вас в нашем магазине оптики</p>
+                </div>
+                <div class="contacts-grid">
+                    <div class="contact-info fade-in">
+                        <h3>Наш магазин в Ушачах</h3>
+                        <div class="contact-item">
+                            <h4>Адрес</h4>
+                            <p>Витебская область, г.п. Ушачи, ул. Советская, 74</p>
+                        </div>
+                        <div class="contact-item phone">
+                            <h4>Телефон</h4>
+                            <p><a href="tel:+375333886469" aria-label="Позвонить: +375 триста тридцать три, 388-64-69">+375 (33) 388-64-69 (МТС)</a></p>
+                        </div>
+                        <div class="contact-item time">
+                            <h4>Режим работы</h4>
+                            <p>Пн-Пт: 8:00 - 15:00<br>Сб, Вс: выходные</p>
+                        </div>
+                    </div>
+                    <div class="map-placeholder fade-in">
+                        <div class="emoji" aria-hidden="true">🗺️</div>
+                        <h4>г.п. Ушачи, ул. Советская, 74</h4>
+                        <p>Витебская область, Беларусь</p>
+                        <a href="https://www.google.com/maps/search/?api=1&query=г.п.+Ушачи,+ул.+Советская,+74" target="_blank" rel="noopener noreferrer" class="btn" aria-label="Открыть адрес на Google Картах">
+                            📍 Открыть на карте
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- 9. ПОДВАЛ САЙТА (ФУТЕР) -->
+    <footer role="contentinfo">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-col">
+                    <h4>Навигация</h4>
+                    <ul>
+                        <li><a href="#home">Главная</a></li>
+                        <li><a href="#categories">Каталог оптики</a></li>
+                        <li><a href="#products">Популярные товары</a></li>
+                        <li><a href="#articles">Полезные статьи</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>Услуги</h4>
+                    <ul>
+                        <li><a href="#advantages">Подбор очков по рецепту</a></li>
+                        <li><a href="#" onclick="openModal(); return false;">Заказать обратный звонок</a></li>
+                        <li><a href="viber://chat?number=+375333886469" target="_blank" rel="noopener noreferrer">💬 Написать в Viber</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>Контакты</h4>
+                    <ul>
+                        <li><a href="tel:+375333886469" aria-label="Позвонить: +375 триста тридцать три, 388-64-69">📞 +375 (33) 388-64-69 (МТС)</a></li>
+                        <li><a href="#contacts">📍 г.п. Ушачи, ул. Советская, 74</a></li>
+                        <li><a href="#contacts">🕐 Пн-Пт: 8:00 – 15:00</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>© 2026 Оптика Ушачи. Все права защищены.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- 10. МОДАЛЬНОЕ ОКНО: СВЯЗАТЬСЯ С НАМИ -->
+    <div class="modal-overlay" id="modalOverlay" role="dialog" aria-modal="true" aria-labelledby="modal-title" aria-hidden="true">
+        <div class="modal">
+            <button class="modal-close" onclick="closeModal()" aria-label="Закрыть окно">✕</button>
+            <h3 id="modal-title">📞 Связаться с нами</h3>
+            <p>Оставьте ваши контакты, и мы перезвоним вам в ближайшее время</p>
+            <form id="contactForm" onsubmit="submitForm(event)" novalidate>
+                <div class="form-group">
+                    <label for="name">Ваше имя <span aria-label="обязательное поле">*</span></label>
+                    <input type="text" id="name" name="name" placeholder="Введите имя" required aria-required="true" aria-invalid="false">
+                    <span class="form-error" id="name-error">Пожалуйста, введите ваше имя</span>
+                </div>
+                <div class="form-group">
+                    <label for="phone">Телефон <span aria-label="обязательное поле">*</span></label>
+                    <input type="tel" id="phone" name="phone" placeholder="+375 (__) ___-__-__" required aria-required="true" aria-invalid="false" pattern="[\+]?[0-9\s\-\(\)]+">
+                    <span class="form-error" id="phone-error">Пожалуйста, введите номер телефона</span>
+                </div>
+                <div class="form-group">
+                    <label for="interest">Что вас интересует?</label>
+                    <select id="interest" name="interest">
+                        <option>Подбор очков по рецепту</option>
+                        <option>Контактные линзы</option>
+                        <option>Узнать цену товара</option>
+                        <option>Другой вопрос</option>
+                    </select>
+                </div>
+                <button type="submit" class="btn-submit">Отправить заявку</button>
+            </form>
+        </div>
+    </div>
+
+    <!-- 11. МОДАЛЬНОЕ ОКНО: СТАТЬИ -->
+    <div class="modal-overlay" id="articleModal" role="dialog" aria-modal="true" aria-labelledby="article-title" aria-hidden="true">
+        <div class="modal">
+            <button class="modal-close" onclick="closeArticle()" aria-label="Закрыть статью">✕</button>
+            <h3 id="article-title">Заголовок статьи</h3>
+            <div id="article-content" style="margin-top: 20px; color: var(--gray); line-height: 1.8;"></div>
+        </div>
+    </div>
+
+    <!-- Подключение скриптов -->
+    <script defer src="js/main.js"></script>
+</body>
+</html>
